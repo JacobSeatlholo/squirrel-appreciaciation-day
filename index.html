@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squirrel Appreciation Day 2027 — 30 January · Cape Town</title>
+<meta name="description" content="Squirrel Appreciation Day 2027 — a day of art, agric-nutrition exhibits, an AI & creativity seminar, wellness and food stalls at the Iziko Museum, Cape Town. Saturday 30 January 2027.">
+<meta property="og:title" content="Squirrel Appreciation Day 2027">
+<meta property="og:description" content="Art · Agric-Nutrition · AI & Creativity · Wellness — Saturday 30 January 2027, Iziko Museum, Cape Town.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#8e3e1e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='46' font-size='44'%3E%F0%9F%90%BF%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#fbf6ee; --ink:#2c2118; --muted:#6d5d4c;
+    --russet:#b4552d; --russet-deep:#8e3e1e; --green:#4a6b3a; --green-deep:#37512b;
+    --sand:#f3e7d3; --card:#fffdf8; --gold:#d9a441; --line:#e7d9c3;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(44,33,24,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.65; font-size:clamp(15px,1.5vw,17px);
+  }
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif; line-height:1.2; margin:0 0 .5em}
+  h1{font-size:clamp(2rem,6vw,3.4rem); letter-spacing:-.01em}
+  h2{font-size:clamp(1.5rem,3.6vw,2.2rem)}
+  h3{font-size:clamp(1.1rem,2.4vw,1.3rem)}
+  p{margin:0 0 1em}
+  a{color:var(--russet-deep)}
+  img{max-width:100%;height:auto;display:block}
+  .wrap{max-width:1080px; margin:0 auto; padding-inline:clamp(16px,4vw,32px)}
+  section{padding-block:clamp(48px,8vw,84px); scroll-margin-top:76px}
+  .eyebrow{
+    display:inline-block; font-size:.78rem; font-weight:700; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--russet-deep); background:#f6dfc8;
+    padding:.35em .9em; border-radius:999px; margin-bottom:1em;
+  }
+  .lede{font-size:clamp(1.05rem,2.2vw,1.25rem); color:var(--muted); max-width:46ch}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,246,238,.92); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; gap:14px; padding-block:10px}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:800; text-decoration:none; color:var(--ink); white-space:nowrap}
+  .brand svg{width:30px;height:30px;flex:none}
+  .brand small{font-weight:700; color:var(--russet-deep)}
+  nav.links{display:flex; gap:4px; margin-left:auto; overflow-x:auto; scrollbar-width:none}
+  nav.links::-webkit-scrollbar{display:none}
+  nav.links a{
+    text-decoration:none; color:var(--ink); font-size:.9rem; font-weight:600;
+    padding:.45em .8em; border-radius:999px; white-space:nowrap;
+  }
+  nav.links a:hover{background:var(--sand)}
+  nav.links a.cta{background:var(--russet); color:#fff}
+  nav.links a.cta:hover{background:var(--russet-deep)}
+  @media (max-width:700px){
+    .nav{flex-wrap:wrap}
+    nav.links{margin-left:0; flex-wrap:wrap; overflow:visible}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding-block:clamp(40px,7vw,72px) clamp(40px,7vw,64px)}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(24px,4vw,48px); align-items:center}
+  @media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
+  .chips{display:flex; flex-wrap:wrap; gap:10px; margin:1.1em 0 1.4em}
+  .chip{
+    display:inline-flex; align-items:center; gap:.5em;
+    background:var(--card); border:1px solid var(--line); border-radius:999px;
+    padding:.5em 1em; font-weight:600; font-size:.92rem;
+  }
+  .chip b{color:var(--russet-deep)}
+  .actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:1.4em}
+  .btn{
+    display:inline-block; text-decoration:none; font-weight:700;
+    padding:.8em 1.5em; border-radius:999px; border:2px solid var(--russet);
+    transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:var(--russet); color:#fff}
+  .btn.ghost{color:var(--russet-deep); background:transparent}
+
+  .countdown{
+    margin-top:1.8em; display:inline-grid; grid-template-columns:repeat(4,auto);
+    gap:10px; align-items:start;
+  }
+  .cd-tile{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:.7em .5em; min-width:74px; text-align:center; box-shadow:var(--shadow);
+  }
+  .cd-tile b{display:block; font-size:clamp(1.4rem,3.5vw,2rem); font-family:Georgia,serif; color:var(--russet-deep); font-variant-numeric:tabular-nums}
+  .cd-tile span{font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+  .cd-note{font-size:.85rem; color:var(--muted); margin-top:.6em}
+
+  .hero-art{position:relative}
+  .hero-art img{border-radius:var(--radius); box-shadow:var(--shadow)}
+  .credit{font-size:.75rem; color:var(--muted); margin-top:.5em; text-align:right}
+
+  /* ---------- facts strip ---------- */
+  .facts{background:var(--green-deep); color:#f4efe2}
+  .facts .wrap{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:clamp(18px,3vw,36px)}
+  .fact b{display:block; font-family:Georgia,serif; font-size:clamp(1.5rem,3.4vw,2rem); color:#f7d9a0}
+  .facts h2{color:#f4efe2}
+  .fact p{margin:.3em 0 0; font-size:.95rem; color:#e3dcc8}
+
+  /* ---------- generic card grids ---------- */
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:clamp(16px,2.5vw,24px)}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:clamp(18px,3vw,26px); box-shadow:var(--shadow);
+  }
+  .card .num{
+    display:inline-flex; width:2.2em; height:2.2em; align-items:center; justify-content:center;
+    border-radius:50%; background:var(--russet); color:#fff; font-weight:800; margin-bottom:.8em;
+    font-family:Georgia,serif;
+  }
+  .card h3{margin-bottom:.4em}
+  .card p{margin:0; color:var(--muted); font-size:.97rem}
+
+  /* ---------- programme timeline ---------- */
+  .timeline{list-style:none; margin:2em 0 0; padding:0; position:relative}
+  .timeline::before{
+    content:""; position:absolute; left:14px; top:8px; bottom:8px; width:3px;
+    background:linear-gradient(var(--russet),var(--gold)); border-radius:2px;
+  }
+  .tl-item{position:relative; padding:0 0 clamp(22px,3.5vw,34px) 52px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-dot{
+    position:absolute; left:0; top:2px; width:31px; height:31px; border-radius:50%;
+    background:var(--card); border:3px solid var(--russet); color:var(--russet-deep);
+    display:flex; align-items:center; justify-content:center; font-weight:800; font-size:.85rem;
+  }
+  .tl-when{font-size:.8rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--green-deep); margin-bottom:.3em}
+  .tl-item h3{margin-bottom:.35em}
+  .tl-item p{color:var(--muted); margin:0; max-width:64ch}
+  .tag{
+    display:inline-block; margin-top:.7em; background:#f6dfc8; color:var(--russet-deep);
+    font-weight:800; font-size:.8rem; padding:.3em .8em; border-radius:999px;
+  }
+
+  /* ---------- KALA feature ---------- */
+  .kala{background:var(--sand)}
+  .kala-grid{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,48px); align-items:center; margin-top:1.6em}
+  @media (max-width:820px){.kala-grid{grid-template-columns:1fr}}
+  .kala img{border-radius:var(--radius); box-shadow:var(--shadow)}
+  blockquote{
+    margin:1.2em 0 0; padding:1em 1.4em; border-left:4px solid var(--gold);
+    background:var(--card); border-radius:0 14px 14px 0;
+    font-family:Georgia,serif; font-size:1.15rem;
+  }
+  blockquote cite{display:block; font-size:.85rem; color:var(--muted); margin-top:.5em; font-style:normal}
+
+  /* ---------- speakers ---------- */
+  .sp-card{border-top:4px solid var(--green)}
+  .sp-role{font-size:.8rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--green-deep)}
+
+  /* ---------- tickets ---------- */
+  .price{font-family:Georgia,serif; font-size:clamp(1.6rem,3.4vw,2.1rem); color:var(--russet-deep); margin:.2em 0 .5em}
+  .price small{font-size:.9rem; color:var(--muted); font-family:inherit}
+  .ticket{border-top:4px solid var(--russet)}
+  .ticket ul{margin:.6em 0 0; padding-left:1.2em; color:var(--muted); font-size:.95rem}
+  .ticket li{margin-bottom:.35em}
+  .notice{
+    margin-top:1.8em; background:#fdf3e0; border:1px dashed var(--gold);
+    border-radius:14px; padding:1em 1.3em; font-size:.95rem; color:#7a5b1f;
+  }
+
+  /* ---------- FAQ ---------- */
+  details{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:1em 1.3em; margin-bottom:12px;
+  }
+  details summary{font-weight:700; cursor:pointer; list-style:none; position:relative; padding-right:28px}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{
+    content:"+"; position:absolute; right:0; top:0; font-size:1.3rem; color:var(--russet-deep); font-weight:400;
+  }
+  details[open] summary::after{content:"–"}
+  details p{margin:.8em 0 0; color:var(--muted)}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--green-deep); color:#f4efe2}
+  .contact h2{color:#f4efe2}
+  .contact .lede{color:#e3dcc8}
+  .contact-card{
+    background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.18);
+    border-radius:var(--radius); padding:clamp(18px,3vw,28px);
+  }
+  .contact-card a{color:#f7d9a0}
+
+  footer{border-top:1px solid var(--line); padding-block:28px; font-size:.85rem; color:var(--muted)}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Squirrel Appreciation Day 2027 home">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <ellipse cx="32" cy="40" rx="16" ry="13" fill="#b4552d"/>
+        <path d="M44 30c10-4 12-16 4-22 4 8-2 12-8 14z" fill="#8e3e1e"/>
+        <circle cx="26" cy="26" r="8" fill="#8e3e1e"/>
+        <circle cx="23.5" cy="24.5" r="1.6" fill="#fbf6ee"/>
+        <path d="M30 46c6-1 10-5 10-11" stroke="#fbf6ee" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span>Squirrel&nbsp;Appreciation&nbsp;Day <small>2027</small></span>
+    </a>
+    <nav class="links" aria-label="Page navigation">
+      <a href="#about">About</a>
+      <a href="#programme">Programme</a>
+      <a href="#focus">Focus&nbsp;Areas</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#tickets">Tickets</a>
+      <a href="#stalls">Stalls</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="cta">Get&nbsp;Tickets</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="Event overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Art · Agric-Nutrition · AI &amp; Creativity · Wellness</span>
+        <h1>Squirrel Appreciation Day&nbsp;2027</h1>
+        <p class="lede">One Saturday in Cape Town where art, agriculture, technology and wellness meet under the oak trees — all in honour of the city's busiest foresters.</p>
+        <div class="chips">
+          <span class="chip">📅 <b>Sat,&nbsp;30&nbsp;January&nbsp;2027</b></span>
+          <span class="chip">📍 Iziko&nbsp;Museum,&nbsp;Cape&nbsp;Town</span>
+          <span class="chip">🕘 09:00&nbsp;–&nbsp;18:00&nbsp;+&nbsp;evening&nbsp;awards</span>
+        </div>
+
+        <div class="countdown" id="countdown" role="timer" aria-label="Countdown to the event">
+          <div class="cd-tile"><b id="cd-d">–</b><span>Days</span></div>
+          <div class="cd-tile"><b id="cd-h">–</b><span>Hours</span></div>
+          <div class="cd-tile"><b id="cd-m">–</b><span>Min</span></div>
+          <div class="cd-tile"><b id="cd-s">–</b><span>Sec</span></div>
+        </div>
+        <p class="cd-note">Counting down to Saturday, 30 January 2027, 09:00 SAST.</p>
+
+        <div class="actions">
+          <a class="btn primary" href="#tickets">Get tickets</a>
+          <a class="btn ghost" href="#programme">See the programme</a>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="assets/hero.jpg" alt="Illustration of a cheerful red squirrel holding an acorn under an oak tree" width="1280" height="731">
+        <figcaption class="credit">Concept art, AI-generated for the organising team</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ FACTS ============ -->
+  <section class="facts" aria-label="Why squirrels matter">
+    <div class="wrap">
+      <h2>Why squirrels deserve a day</h2>
+      <div class="fact">
+        <b>200+ species</b>
+        <p>Squirrels are one of the most widespread rodent families on Earth, from tiny African ground squirrels to flying squirrels.</p>
+      </div>
+      <div class="fact">
+        <b>They plant forests</b>
+        <p>Acorns buried and forgotten sprout into new oaks — squirrels are unpaid reforestation workers.</p>
+      </div>
+      <div class="fact">
+        <b>Started in 2002</b>
+        <p>The day was founded by wildlife rehabilitator Christy Hargrove in Asheville, North Carolina, and is traditionally marked on 21 January.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <span class="eyebrow">About the event</span>
+      <h2>A Cape Town celebration with a bigger mission</h2>
+      <p class="lede">Squirrel Appreciation Day is traditionally observed worldwide on 21 January — but Cape Town gets the weekend treatment. Our main celebration lands on <strong>Saturday, 30 January 2027</strong>, so families, students and professionals can all join in.</p>
+      <p>This is not just a nature day. The programme deliberately weaves together four threads: knowing and protecting squirrels, adopting a holistic lifestyle, learning artificial intelligence, and exploring AI-driven creativity. Visitors can walk an art and agric-nutrition exhibition, sit in on a seminar with speakers from technology, agriculture and academia, browse food stalls, and stay on for the evening awards and thanksgiving.</p>
+      <p>The organising team is finalising its partner list — including the Amazon Skills Centre community — and a full speaker line-up will be published on this page as confirmations land. Seating is intentionally limited, so early registration matters.</p>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMME ============ -->
+  <section id="programme" style="background:var(--sand)">
+    <div class="wrap">
+      <span class="eyebrow">Programme</span>
+      <h2>How the days unfold</h2>
+      <p class="lede">The celebration spans two days: an official launch the evening before, then the full-day main event on the Saturday.</p>
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-dot">1</span>
+          <div class="tl-when">Late January 2027 · date to be confirmed</div>
+          <h3>Media briefing — Amazon Skills Centre</h3>
+          <p>The press and partners get the first look at the event programme, the exhibition and the platform you are on right now. Final attendees are still being confirmed.</p>
+          <span class="tag">Invite-only</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot">2</span>
+          <div class="tl-when">Friday, 29 January 2027 · evening</div>
+          <h3>Official launch — Gala dinner &amp; awards</h3>
+          <p>The celebration opens with a gala dinner at the Iziko Museum. Tickets are R350 per person and seating is limited to roughly 180 places.</p>
+          <span class="tag">R350 pp</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot">3</span>
+          <div class="tl-when">Saturday, 30 January 2027 · 09:00 – 18:00</div>
+          <h3>Main event — exhibition, seminar &amp; food stalls</h3>
+          <p>Doors open at 09:00. Explore the art &amp; agric-nutrition exhibition, join the seminar and speaker sessions on AI, wellness and sustainability, meet students from CPUT and partner universities, and refuel at the food stalls.</p>
+          <span class="tag">All welcome</span>
+        </li>
+        <li class="tl-item">
+          <span class="tl-dot">4</span>
+          <div class="tl-when">Saturday, 30 January 2027 · from 19:00 till late</div>
+          <h3>Awards &amp; thanksgiving evening</h3>
+          <p>The day closes with an awards ceremony and thanksgiving celebration honouring the exhibitors, volunteers and partners who made the month possible.</p>
+          <span class="tag">R250</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ FOCUS AREAS ============ -->
+  <section id="focus">
+    <div class="wrap">
+      <span class="eyebrow">Four main focus areas</span>
+      <h2>What the day stands for</h2>
+      <p class="lede">Every activity on the programme maps back to one of the four focus areas agreed with the client.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="num">1</span>
+          <h3>Know squirrels</h3>
+          <p>Learn to identify local species, understand what they eat, and find out how urban gardens, campuses and parks can become safer habitats.</p>
+        </div>
+        <div class="card">
+          <span class="num">2</span>
+          <h3>Adopt a holistic lifestyle</h3>
+          <p>Wellness sessions and the Wellnescape experience connect time outdoors, mindful eating and sustainable living back to everyday routines.</p>
+        </div>
+        <div class="card">
+          <span class="num">3</span>
+          <h3>Learn AI</h3>
+          <p>Beginner-friendly sessions demystify artificial intelligence — what it is, how it is already used in agriculture and conservation, and how to start learning it.</p>
+        </div>
+        <div class="card">
+          <span class="num">4</span>
+          <h3>AI &amp; creativity</h3>
+          <p>Exhibits and demonstrations show AI as a creative collaborator — from robotic art to generative design — proving technology and imagination belong together.</p>
+        </div>
+      </div>
+
+      <div class="kala-grid" style="margin-top:clamp(32px,5vw,56px)">
+        <img src="assets/kala.jpg" alt="Concept art of KALA, a robotic squirrel sculpture made of copper and brass gears on a museum pedestal" loading="lazy" width="1280" height="731">
+        <div>
+          <span class="eyebrow">KALA · robotic art</span>
+          <h3 style="font-size:clamp(1.3rem,3vw,1.7rem)">Meet KALA — the spirit of the exhibition</h3>
+          <p>KALA is the creative mascot of the AI &amp; creativity focus area: a robotic sculpture envisioned in the same playful frame as the squirrel we celebrate. It anchors the exhibition's blend of nature, machinery and imagination.</p>
+          <blockquote>
+            “KALA → Hawaii → ancient intelligence principle: nothing is impossible.”
+            <cite>— from the founding team's planning notes</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SPEAKERS ============ -->
+  <section id="speakers" style="background:var(--sand)">
+    <div class="wrap">
+      <span class="eyebrow">Seminar &amp; speakers</span>
+      <h2>Voices on the programme</h2>
+      <p class="lede">The final speaker list is being confirmed ("final peeps" pending). These are the strands confirmed so far from the planning meeting:</p>
+      <div class="cards">
+        <div class="card sp-card">
+          <span class="sp-role">Technology</span>
+          <h3>AWS — Amazon Web Services</h3>
+          <p>Cloud and AI perspectives from the Amazon Skills Centre community, which also hosts the event's media briefing.</p>
+        </div>
+        <div class="card sp-card">
+          <span class="sp-role">Art &amp; society</span>
+          <h3>Humanistic art &amp; responsibility</h3>
+          <p>How artists keep humanity — and accountability — at the centre when technology enters the creative studio.</p>
+        </div>
+        <div class="card sp-card">
+          <span class="sp-role">Agriculture</span>
+          <h3>Agriculture meets AI</h3>
+          <p>Practical views on smart farming, soil, and the agric-nutrition themes showcased across the exhibition.</p>
+        </div>
+        <div class="card sp-card">
+          <span class="sp-role">Students</span>
+          <h3>Students from CPUT &amp; partner universities</h3>
+          <p>Emerging voices present student projects and join the seminar panels alongside established speakers.</p>
+        </div>
+        <div class="card sp-card">
+          <span class="sp-role">Community</span>
+          <h3>AI Women</h3>
+          <p>Building representation of women in artificial intelligence — what inclusion looks like in South Africa's tech landscape.</p>
+        </div>
+        <div class="card sp-card">
+          <span class="sp-role">Wellness</span>
+          <h3>Wellness escape sessions</h3>
+          <p>Guided wellness experiences running through the day, tied to the holistic-lifestyle focus area.</p>
+        </div>
+      </div>
+      <div class="notice">📢 The confirmed speaker names and running order will be published on this page — check back after the media briefing.</div>
+    </div>
+  </section>
+
+  <!-- ============ TICKETS ============ -->
+  <section id="tickets">
+    <div class="wrap">
+      <span class="eyebrow">Tickets &amp; pricing</span>
+      <h2>Plan your day</h2>
+      <p class="lede">Prices below were agreed at the planning meeting. Booking and payment details will be published here as soon as they are finalised.</p>
+      <div class="cards">
+        <div class="card ticket">
+          <span class="sp-role">Friday 29 Jan · evening</span>
+          <h3>Gala launch dinner</h3>
+          <div class="price">R350 <small>per person</small></div>
+          <ul>
+            <li>Official opening of Squirrel Appreciation Day 2027</li>
+            <li>Dinner &amp; awards at the Iziko Museum</li>
+            <li>Limited to ±180 seats — early booking advised</li>
+          </ul>
+        </div>
+        <div class="card ticket">
+          <span class="sp-role">Saturday 30 Jan</span>
+          <h3>Wellnescape experience</h3>
+          <div class="price">R250 <small>per person</small></div>
+          <ul>
+            <li>Guided wellness sessions woven through the main day</li>
+            <li>Ties into the holistic-lifestyle focus area</li>
+            <li>Suitable for all ages</li>
+          </ul>
+        </div>
+        <div class="card ticket">
+          <span class="sp-role">Vendors &amp; exhibitors</span>
+          <h3>Exhibition or food stall</h3>
+          <div class="price">R1 000–R1 200 <small>per stall</small></div>
+          <ul>
+            <li>Trade or exhibit in the art &amp; agric-nutrition hall</li>
+            <li>Food stalls welcome for the full Saturday programme</li>
+            <li>Enquire via the contact section below</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notice">🎟️ Booking links, payment methods and the final schedule are in their final confirmation stage — this page will be updated the moment they are released.</div>
+    </div>
+  </section>
+
+  <!-- ============ STALLS ============ -->
+  <section id="stalls" style="background:var(--sand)">
+    <div class="wrap">
+      <span class="eyebrow">Exhibition &amp; food stalls</span>
+      <h2>Calling artists, growers and food-makers</h2>
+      <p>The exhibition hall is the heartbeat of the Saturday programme: a curated mix of visual art, agric-nutrition displays and community stalls. It is designed for browsing, tasting and conversation — and every stallholder becomes part of the day's story.</p>
+      <p>We are inviting visual artists with nature or technology themes, urban-agriculture and nutrition projects, student showcases, and food vendors with a sustainability angle. Stall packages range from <strong>R1 000 to R1 200</strong> depending on position and size, and the floor plan accommodates a compact, high-traffic layout — around 150 to 180 visitors are expected through the day.</p>
+      <p>Space is deliberately limited to keep the hall lively rather than sprawling, so stall applications are handled in order of arrival. Once booking opens, confirmed stallholders receive floor-plan details, setup times for Saturday morning, and load-up instructions after the evening awards.</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions people ask first</h2>
+      <details>
+        <summary>When and where is the event?</summary>
+        <p>The main celebration is on Saturday, 30 January 2027 at the Iziko Museum in Cape Town, running 09:00–18:00, with the awards and thanksgiving evening from 19:00. The official gala launch dinner takes place the evening before, on Friday, 29 January 2027.</p>
+      </details>
+      <details>
+        <summary>Isn't Squirrel Appreciation Day on 21 January?</summary>
+        <p>Internationally, yes — the day was founded by wildlife rehabilitator Christy Hargrove and first celebrated on 21 January 2002. The Cape Town celebration moves to the Saturday of that weekend window so families and students can attend; in 2027 that is 30 January.</p>
+      </details>
+      <details>
+        <summary>What do tickets cost?</summary>
+        <p>The gala launch dinner is R350 per person and the Wellnescape experience is R250. Exhibition and food stalls for vendors cost R1 000–R1 200 per stall. General access details for the Saturday programme will be published with the booking release.</p>
+      </details>
+      <details>
+        <summary>Can students get involved?</summary>
+        <p>Absolutely. Students from CPUT and partner universities are part of the seminar programme, and student projects feature in the exhibition. Reach out through the contact section once bookings open to reserve a showcase slot.</p>
+      </details>
+      <details>
+        <summary>Is the event suitable for children?</summary>
+        <p>Yes — the exhibition, stalls and squirrel-focused activities are family-friendly. Evening functions are better suited to adults, but children are welcome when accompanied.</p>
+      </details>
+      <details>
+        <summary>How do I book a stall or gala tickets?</summary>
+        <p>Booking and payment details are in their final confirmation stage and will be published on this page. Keep an eye on this space, or ask the organising team to add you to the interest list.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <span class="eyebrow" style="background:rgba(255,255,255,.15); color:#f7d9a0">Contact &amp; bookings</span>
+      <h2>Be part of Squirrel Appreciation Day 2027</h2>
+      <p class="lede">Whether you want a gala seat, a Wellnescape slot, a stall for your art or food, or your name on the student showcase — the next step is simple.</p>
+      <div class="contact-card">
+        <p style="font-size:1.05rem"><strong>Bookings open soon.</strong> The organising team is finalising payment channels and the confirmed programme. When they go live, booking links and contact details will be published right here at the top of this section.</p>
+        <p style="margin-bottom:0">This platform lives openly on GitHub — see the project repository at <a href="https://github.com/JacobSeatlholo/squirrel-appreciaciation-day">github.com/JacobSeatlholo/squirrel-appreciaciation-day</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 Squirrel Appreciation Day organising team · Cape Town</span>
+    <span>Concept art on this page is AI-generated · <a href="https://github.com/JacobSeatlholo/squirrel-appreciaciation-day">Source on GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var target = new Date('2027-01-30T09:00:00+02:00').getTime();
+  var el = {
+    d: document.getElementById('cd-d'),
+    h: document.getElementById('cd-h'),
+    m: document.getElementById('cd-m'),
+    s: document.getElementById('cd-s')
+  };
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    var diff = target - Date.now();
+    if (diff <= 0) {
+      document.getElementById('countdown').innerHTML =
+        '<div class="cd-tile" style="grid-column:1/-1"><b>🎉</b><span>The day is here — see you at the museum!</span></div>';
+      clearInterval(timer);
+      return;
+    }
+    el.d.textContent = Math.floor(diff / 86400000);
+    el.h.textContent = pad(Math.floor(diff % 86400000 / 3600000));
+    el.m.textContent = pad(Math.floor(diff % 3600000 / 60000));
+    el.s.textContent = pad(Math.floor(diff % 60000 / 1000));
+  }
+  var timer = setInterval(tick, 1000);
+  tick();
+})();
+</script>
+
+</body>
+</html>
